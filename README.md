@@ -1,16 +1,33 @@
-## Hi there 👋
+# Jermaine Nelson 👋
 
-<!--
-**JSama99/Jsama99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of TalonSight.
 
-Here are some ideas to get you started:
+Building an AI Creative Operating System for music, video, comics, and creator commerce.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- TalonFly Marketplace
+- POW Ledger Trust Infrastructure
+- Sonic Genesis
+- AI Creator Tools
+
+## Tech Stack
+- React
+- Next.js
+- Node.js
+- PostgreSQL
+- Replit
+- AI APIs
+
+## Philosophy
+Build systems, not tools.
+
+## Connect
+- Website: https://talonsight.com
+
+## Currently Shipping
+- TalonFly seller flow
+- POW verification UX
+- Sonic Genesis prototype
+
+## Open To
+Partnerships • Builders • Early adopters
